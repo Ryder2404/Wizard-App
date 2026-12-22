@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tagwerk</title>
+  <meta name="description" content="Tagesroutine abhaken, Serien halten, Level aufsteigen – komplett offline">
+  <meta name="theme-color" content="#10151d">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Tagwerk">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="app"></main>
+  <nav id="tabs" class="tabs" aria-label="Bereiche" hidden>
+    <button data-act="tab" data-tab="today">Heute</button>
+    <button data-act="tab" data-tab="stats">Dashboard</button>
+    <button data-act="tab" data-tab="more">Einstellungen</button>
+  </nav>
+  <dialog id="sheet" aria-label="Tagesdetails"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <script src="logic.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
