@@ -1,3 +1,6 @@
+> In diesem Repository liegen zwei Apps: der Wizard-Begleiter (Hauptordner) und
+> **Tagwerk**, ein Tracker für die Tagesroutine (Ordner [`routine/`](routine/README.md)).
+
 # Wizard Begleiter – 30 Jahre Jubiläumsedition
 
 Eine Web-App (PWA) als Punkteblock und Regelhilfe für das Kartenspiel **Wizard**.
